@@ -1,0 +1,20 @@
+{
+  "name": "decisionflow-ai-prototype",
+  "version": "1.0.0",
+  "main": "index.html",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test.mjs",
+    "preview": "http-server . -p 4173 -c-1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Offline React decision-management dashboard prototype for a business challenge",
+  "dependencies": {
+    "esbuild": "^0.25.5",
+    "puppeteer-core": "^24.10.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}
